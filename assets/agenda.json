@@ -1,0 +1,26 @@
+[
+  {
+    "time": "09:00 - 09:30",
+    "place": "Auditorium",
+    "theme": "AI",
+    "tags": ["Keynote", "AI", "ML"],
+    "title": "Warm up: AI and Accessibility",
+    "description": "This session provides a focused, practical overview of how artificial intelligence is transforming accessibility. "
+  },
+  {
+    "time": "10:00 - 11:00",
+    "place": "Workshop",
+    "theme": "AI",
+    "tags": ["AI", "Hacking", "Workshop"],
+    "title": "Keynote: Hackers in the AI era",
+    "description": "In this talk, Kostas Chalkias examines how artificial intelligence has become the most powerful accelerant in the history of hacking."
+  },
+  {
+    "time": "11:30 - 12:30",
+    "place": "Open Space",
+    "theme": "AI",
+    "tags": ["AI", "Ethics", "Discussion"],
+    "title": "Creating networks that Sense, Think and Act",
+    "description": "The future of networking is autonomous, that future is here today. In Nokia we are building networks that don’t just connect—they understand, adapt, and evolve to meet the ever-changing demands of our digital world."
+  }
+]
