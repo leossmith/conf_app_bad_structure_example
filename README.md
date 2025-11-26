@@ -1,6 +1,6 @@
 # Flutter: The Bad Structure Example
 
-
+This is a conference app for Open Conf 2025 Flutter workshop
 
 
 ## ⚠️ Disclaimer: This is an Anti-Pattern
@@ -8,6 +8,8 @@
 This project is intentionally structured poorly to serve as an educational example of **what not to do** in a Flutter application. It is designed to highlight common pitfalls that new developers might fall into and to demonstrate the importance of a well-organized project structure.
 
 **DO NOT use this project as a template for your own applications.**
+
+*** You can grab the ["The Better Structure Example"](https://github.com/leossmith/conf_app_better_structure_example)
 
 ---
 
